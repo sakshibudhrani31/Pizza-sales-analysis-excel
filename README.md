@@ -17,7 +17,9 @@ Pizza sales were highest in july month.
 Large size classic pizza was highly demanded.
 Friday recorded the highest selling pizza day.
 
-##Dashboard
+##Dashboard Image
+<img width="1195" height="610" alt="Screenshot (30)" src="https://github.com/user-attachments/assets/24b02de6-4046-46dc-9437-90e17d2951c4" />
+
 
 
 
